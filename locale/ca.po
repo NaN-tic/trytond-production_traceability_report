@@ -57,3 +57,11 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:production.print_traceability,start,print_:"
 msgid "Print"
 msgstr "Imprimeix"
+
+msgctxt "field:production.traceability.start,direction:"
+msgid "Direction"
+msgstr "Direcció"
+
+msgctxt "model:production.traceability.start,string:"
+msgid "Production Traceability Start"
+msgstr "Inici de la impressió de la traçabilitat de producció"
